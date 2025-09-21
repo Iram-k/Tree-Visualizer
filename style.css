@@ -1,0 +1,99 @@
+/* General Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background: linear-gradient(to right, #83a4d4, #b6fbff);
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 800px;
+    margin-top: 50px;
+    text-align: center;
+    background: rgba(255, 255, 255, 0.9);
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+/* Input Section */
+.input-section {
+    margin-bottom: 20px;
+}
+
+input[type="text"] {
+    padding: 10px;
+    width: 60%;
+    border: 2px solid #4caf50;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    border: none;
+    background: #4caf50;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background: #45a049;
+}
+
+/* Tree Container */
+#treeContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 30px;
+}
+
+/* Tree Node */
+.node {
+    position: relative;
+    display: inline-block;
+    padding: 10px 20px;
+    margin: 10px;
+    background: #4caf50;
+    color: white;
+    border-radius: 8px;
+    transition: transform 0.3s, background 0.3s;
+}
+
+.node:hover {
+    background: #45a049;
+    transform: scale(1.1);
+}
+
+/* Lines */
+.node::before,
+.node::after {
+    content: '';
+    position: absolute;
+    top: -20px;
+    border-left: 2px solid #333;
+    border-bottom: 2px solid #333;
+}
+
+.node::before {
+    left: -20px;
+    height: 20px;
+}
+
+.node::after {
+    right: -20px;
+    height: 20px;
+}
